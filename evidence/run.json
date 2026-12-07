@@ -1,0 +1,9 @@
+{
+  "feature": "configuraciones-de-vista",
+  "action": "Launch con bun run local del commit f12e806 contra el núcleo del stack de pruebas (127.0.0.1:3191) en :3202; Doctor (GET /health y /manifest de la app); Drive de las filas de solo lectura del mapa de features/configuraciones-de-vista.md; Cleanup con SIGTERM a dev-local",
+  "result": "Doctor pasa (health ok/ready, technicalId subject-configuraciones-de-vista). subject-configuraciones-de-vista.listar GET /view-config-preset vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401). Pasa.",
+  "artifacts": [
+    "evidence/configuraciones-de-vista/doctor.json",
+    "evidence/configuraciones-de-vista/listar.json"
+  ]
+}

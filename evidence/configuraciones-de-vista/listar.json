@@ -1,0 +1,43 @@
+{
+  "id": "subject-configuraciones-de-vista.listar",
+  "ruta": "GET /view-config-preset",
+  "esperado": "título \"Configuraciones de vista\" y `GET` del listado en 200",
+  "muta": "no",
+  "via": "núcleo /api/m (sesión interna semilla)",
+  "status": 200,
+  "ms": 10,
+  "body": {
+    "data": [
+      {
+        "id": "view-con_6ddf60ac7a114b77",
+        "name": "Configuraciones de vista (ejemplo)",
+        "description": "Registro semilla de la app. Sustituye al migrar desde Mongo.",
+        "is_active": true,
+        "state": null,
+        "ref": "seed-configuraciones-de-vista",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": null,
+        "created_at": "2026-12-06T19:15:38.469Z",
+        "updated_at": "2026-12-06T19:15:38.469Z",
+        "scope": null,
+        "is_template": null,
+        "force_locked": null,
+        "appearance": null,
+        "assigned_user_ids": null,
+        "assigned_user_group_ids": null,
+        "table_configs": null,
+        "feature_map_test": false
+      }
+    ],
+    "total_elementos": 1,
+    "message": "Ruta encontrada",
+    "fv_denied": [
+      "custom_data",
+      "payload",
+      "appearance"
+    ]
+  },
+  "sin_sesion_status": 401
+}
